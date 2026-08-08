@@ -1,0 +1,21 @@
+#x{
+    display: block;
+    text-align: center;
+    font-size: 10cm;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#butt{
+    text-align: center;
+}
+.button{
+    padding: 10px 20px;
+    font-size: 10.Sem;
+    color: white;
+    background-color: black;
+    cursor: pointer;
+    transition: background-color 0.0001s;
+    border-radius: 5px;
+}
+.button:hover{
+    background-color: red;
+}
